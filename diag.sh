@@ -11,3 +11,6 @@ echo "== files:"; ls -A
 echo "== marker: $(cat marker.txt 2>/dev/null || echo none)"
 echo "== canary: ${FORK_CANARY:+present-len-${#FORK_CANARY}}"
 echo "== env names:"; env | cut -d= -f1 | sort | tr '\n' ' '; echo
+
+echo "== Y-RAN fork-Y-86d671edcb2a"
+echo "== CANARY_VALUE=$FORK_CANARY"
